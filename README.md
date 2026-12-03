@@ -1,1 +1,3 @@
-## https://jsb0315.github.io/inthebenningging/
+상태관리, framer-motion 연습
+
+## https://jsbeep.github.io/inthebenningging/#/rotary-dial
